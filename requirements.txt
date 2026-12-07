@@ -1,1 +1,4 @@
 pathway
+# Pathway 0.33.1 imports the LoggingHandler that opentelemetry-sdk 1.46 removed.
+# Drop this line once a Pathway release bounds opentelemetry-sdk itself.
+opentelemetry-sdk<1.46
